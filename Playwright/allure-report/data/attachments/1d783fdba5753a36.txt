@@ -1,0 +1,13 @@
+{
+  token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2ODljY2E3NzZmNTg1ZWI2MGQ3NjBhNTciLCJ1c2VyRW1haWwiOiJhYmNkZmdoaWprbEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo5ODM3NDY1NDMyLCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3NzYzODUxLCJleHAiOjE3ODkzMjE0NTF9.vRGn8OKsoO2kMRTTxg3QyGa3Vu4r2m9-McrZU2uyhgU',
+  userId: '689cca776f585eb60d760a57',
+  message: 'Login Successfully'
+}
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2ODljY2E3NzZmNTg1ZWI2MGQ3NjBhNTciLCJ1c2VyRW1haWwiOiJhYmNkZmdoaWprbEBnbWFpbC5jb20iLCJ1c2VyTW9iaWxlIjo5ODM3NDY1NDMyLCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3NzYzODUxLCJleHAiOjE3ODkzMjE0NTF9.vRGn8OKsoO2kMRTTxg3QyGa3Vu4r2m9-McrZU2uyhgU
+[
+  'ZARA COAT 3$ 11500 View Add To Cart',
+  'ADIDAS ORIGINAL$ 11500 View Add To Cart',
+  'iphone 13 pro$ 55000 View Add To Cart'
+]
+Your order id is :  | 68c5591af669d6cb0ac94f67 | 
+order verified suucessfully

@@ -1,0 +1,58 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e5]:
+    - generic [ref=e7]:
+      - link "Automation Automation Practice":
+        - /url: ""
+        - generic [ref=e8] [cursor=pointer]:
+          - heading "Automation" [level=3] [ref=e9] [cursor=pointer]
+          - paragraph [ref=e10] [cursor=pointer]: Automation Practice
+    - text: 
+    - link "London QA Meetup @Rahul Shetty - Limited Seats! Book Now!" [ref=e11] [cursor=pointer]:
+      - /url: https://qasummit.org/
+    - list [ref=e12]:
+      - listitem [ref=e13] [cursor=pointer]:
+        - button " HOME" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15] [cursor=pointer]: 
+          - text: HOME
+      - listitem
+      - listitem [ref=e16] [cursor=pointer]:
+        - button " ORDERS" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18] [cursor=pointer]: 
+          - text: ORDERS
+      - listitem [ref=e19] [cursor=pointer]:
+        - button " Cart" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21] [cursor=pointer]: 
+          - text: Cart
+      - listitem [ref=e22] [cursor=pointer]:
+        - button "Sign Out" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24] [cursor=pointer]: 
+          - text: Sign Out
+  - generic [ref=e28]:
+    - paragraph [ref=e30]: Thank you for Shopping With Us
+    - generic [ref=e31]:
+      - generic [ref=e32]: order summary
+      - generic [ref=e34]:
+        - generic [ref=e35]: Order Id
+        - generic [ref=e36]: 68c55894f669d6cb0ac94d95
+      - generic [ref=e38]:
+        - generic [ref=e40]:
+          - generic [ref=e41]: Billing Address
+          - paragraph [ref=e42]: abcdfghijkl@gmail.com
+          - paragraph [ref=e43]: Country - India
+        - generic [ref=e45]:
+          - generic [ref=e46]: Delivery Address
+          - paragraph [ref=e47]: abcdfghijkl@gmail.com
+          - paragraph [ref=e48]: Country - India
+      - generic [ref=e51]: Product Ordered
+      - generic [ref=e54]:
+        - img [ref=e56]
+        - generic [ref=e57]:
+          - generic [ref=e58]: ADIDAS ORIGINAL
+          - generic [ref=e59]:
+            - generic [ref=e60]: by ECOM
+            - generic [ref=e61]: $ 11500
+      - generic [ref=e63] [cursor=pointer]: View Orders
+```

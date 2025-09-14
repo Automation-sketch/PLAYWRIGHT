@@ -1,0 +1,24 @@
+// comparing the text at cart
+    // const producttext= page.locator('.text-left').textContent();
+    // const productHeader= page.locator('.caption h4').textContent();
+    // const productHeaderCount=productHeader.count();
+
+
+    // for(let i=0;i<productHeaderCount;i++);
+    //     const MainName= productHeader.page.locator('.caption h4').n(i).textContent();
+    //     console.log(MainName)
+    // if(producttext=== MainName){
+    //     console.log('Products matched at the cart')
+    // }
+
+// Compare the price 
+    // const ItemPriceCheck=await page.locator('.text-right').nth(2).textContent();
+    
+    // const itemPrice = parseFloat(ItemPriceCheck?.replace(/[^0-9.]/g, '') ?? '0');
+    // const priceValue = parseFloat(pricevalue?.replace(/[^0-9.]/g, '') ?? '0');
+
+    
+    // expect(pricevalue).not.toBeNull();
+    // expect(ItemPriceCheck).not.toBeNull();
+
+    // expect (ItemPriceCheck).toBe(pricevalue);

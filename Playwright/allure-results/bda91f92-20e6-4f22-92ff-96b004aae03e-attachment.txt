@@ -1,0 +1,8 @@
+[
+  'ZARA COAT 3$ 11500 View Add To Cart',
+  'ADIDAS ORIGINAL$ 11500 View Add To Cart',
+  'iphone 13 pro$ 55000 View Add To Cart'
+]
+C:\WINDOWS\system32\cmd.exe 
+Your order id is :  | 68c558adf669d6cb0ac94deb | 
+order verified suucessfully
